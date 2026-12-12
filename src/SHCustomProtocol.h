@@ -695,6 +695,7 @@ public:
 	void setup()
 	{
 		tft.init();
+		simFlag.begin();
 		loadDashboardTheme();
 		prepareThemePreviewData();
 		tft.setRotation(DASHBOARD_DISPLAY_ROTATION);
